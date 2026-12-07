@@ -1,0 +1,33 @@
+# Dify source code and runtime data (third-party; not part of this repository)
+dify/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+credentials*
+secrets/
+
+# Runtime data / databases
+volumes/
+data/
+*.sqlite
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
